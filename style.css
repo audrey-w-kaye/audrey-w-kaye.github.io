@@ -1,0 +1,25 @@
+body {
+    background-color: #ECB6EC;
+}
+
+img {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-right: 30px;
+    padding-left: 30px;
+}
+
+h1 {
+    font-family: Helvetica;
+    color: #5C005C;
+    margin-top: 20%;
+    margin-bottom: 20%;
+}
+
+.center {
+    display: block;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
