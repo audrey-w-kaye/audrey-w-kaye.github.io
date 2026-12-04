@@ -1,25 +1,192 @@
 body {
     background-color: #ECB6EC;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-img {
-    padding-top: 30px;
-    padding-bottom: 30px;
-    padding-right: 30px;
-    padding-left: 30px;
+.main-image img {
+    display: block;
+    width: 210px;
+    max-width: 80vw;
+    height: auto;
+    margin: 0 auto 20px;
 }
 
 h1 {
     font-family: Helvetica;
     color: #5C005C;
-    margin-top: 20%;
-    margin-bottom: 20%;
+    text-align: center;
+    font-size: clamp(1rem, 8vw, 2rem);
+    white-space: nowrap;
+    margin: 0;
 }
 
-.center {
-    display: block;
-    margin-top: auto;
-    margin-bottom: auto;
-    margin-left: auto;
-    margin-right: auto;
+h3 {
+    font-family: Helvetica;
+    color: #5C005C;
+    text-align: left;
+    font-size: clamp(1rem, 8vw, 2rem);
+    white-space: nowrap;
 }
+
+.hero {
+    text-align: center;
+}
+
+/* This section is to place the links around the main image in semicircles (had some AI help because the placement was confusing to get consistent */
+.hero-stage {
+    position: relative;
+    width: min(760px, 94vw);
+    --image-size: clamp(92px, 10vw, 150px);
+    --image-step: clamp(130px, calc(12vw + 20px), 200px);
+    height: calc(84px + var(--image-size) + var(--image-step) + var(--image-step));
+}
+
+.main-image {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -58%);
+    z-index: 2;
+}
+
+.image-link {
+    position: absolute;
+    width: var(--image-size);
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+}
+
+.image-label {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 130%;
+    color: #5C005C;
+    font-family: Helvetica, sans-serif;
+    font-size: clamp(0.65rem, 1.2vw, 0.85rem);
+    line-height: 1;
+    text-align: center;
+}
+
+.image-link img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transform-origin: center;
+    transition: transform 150ms ease;
+}
+
+.image-link:hover img {
+    animation: image-hover 180ms ease-in-out infinite alternate;
+}
+
+@keyframes image-hover {
+    from {
+        transform: scale(1.1) rotate(-2deg);
+    }
+
+    to {
+        transform: scale(1.1) rotate(2deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .image-link img {
+        transition: none;
+    }
+
+    .image-link:hover img {
+        animation: none;
+        transform: scale(1.1);
+    }
+}
+
+.placeholder-left-top img,
+.placeholder-right-top img {
+    width: 120%;
+    height: 120%;
+}
+
+.placeholder-left-top,
+.placeholder-right-top {
+    top: 42px;
+}
+
+.placeholder-left-middle,
+.placeholder-right-middle {
+    top: calc(42px + var(--image-step));
+}
+
+.placeholder-left-bottom,
+.placeholder-right-bottom {
+    top: calc(42px + var(--image-step) + var(--image-step));
+}
+
+.placeholder-left-top {
+    left: 10%;
+}
+
+.placeholder-left-middle {
+    left: 1%;
+}
+
+.placeholder-left-bottom {
+    left: 10%;
+}
+
+.placeholder-right-top {
+    right: 10%;
+}
+
+.placeholder-right-middle {
+    right: 1%;
+}
+
+.placeholder-right-bottom {
+    right: 10%;
+}
+
+@media (max-width: 600px) {
+    .hero-stage {
+        height: 360px;
+        --image-size: 76px;
+        --image-step: 96px;
+    }
+
+    .main-image {
+        transform: translate(-50%, -54%);
+    }
+
+    .main-image img {
+        width: 150px;
+    }
+
+    .image-link {
+        width: var(--image-size);
+    }
+
+    .placeholder-left-top,
+    .placeholder-right-top {
+        top: 70px;
+    }
+
+    .placeholder-left-middle,
+    .placeholder-right-middle {
+        top: 166px;
+    }
+
+    .placeholder-left-bottom,
+    .placeholder-right-bottom {
+        top: 262px;
+    }
+}
+/* End of the semi-circle link placement section */
+

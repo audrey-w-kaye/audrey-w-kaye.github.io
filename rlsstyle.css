@@ -1,0 +1,31 @@
+body {
+    background-color: #ECB6EC;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+}
+
+img {
+    display: block;
+    width: 210px;
+    max-width: 80vw;
+    height: auto;
+    margin: 0 auto 20px;
+}
+
+h1 {
+    font-family: Helvetica;
+    color: #5C005C;
+    white-space: nowrap;
+}
+
+h2 {
+    font-family: Helvetica;
+    color: #5C005C;
+    white-space: nowrap;
+}
+
+a {
+    font-family: Helvetica;
+    color: #5C005C;
+}
