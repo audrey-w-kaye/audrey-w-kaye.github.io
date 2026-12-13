@@ -1,0 +1,61 @@
+body {
+    background-color: #ECB6EC;
+}
+
+h1 {
+    font-family: Helvetica;
+    color: #5C005C;
+    white-space: nowrap;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+h2 {
+    font-family: Helvetica;
+    color: #5C005C;
+    white-space: nowrap;
+    padding-top: 15px;
+}
+
+p {
+    font-family: Helvetica;
+    color: #5C005C;
+}
+
+a {
+    font-family: Helvetica;
+    color: #5C005C;
+}
+
+iframe {
+    padding-bottom: 20px;
+    padding-left: 10px;
+}
+
+.btn-primary {
+    background-color: #5C005C;
+    border-color: #5C005C;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #380038;
+    border-color: #380038;
+}
+
+.btn-secondary {
+    background-color: #5C005C;
+    border-color: #5C005C;
+    position:absolute;
+    top:0;
+    right:0;
+}
+
+.btn-secondary:hover {
+    background-color: #380038;
+    border-color: #380038;
+}
+
+.contact-form {
+    padding-bottom: 20px;
+}
