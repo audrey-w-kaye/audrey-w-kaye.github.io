@@ -20,11 +20,16 @@ h2 {
 p {
     font-family: Helvetica;
     color: #5C005C;
+    padding-left: 10px;
 }
 
 a {
     font-family: Helvetica;
     color: #5C005C;
+}
+
+a:hover {
+    color: #380038;
 }
 
 iframe {
@@ -49,6 +54,7 @@ iframe {
     position:absolute;
     top:0;
     right:0;
+    margin: 15px;
 }
 
 .btn-secondary:hover {
@@ -58,4 +64,23 @@ iframe {
 
 .contact-form {
     padding-bottom: 20px;
+}
+
+.flex-container {
+            display: flex;
+            gap: 20px;
+            padding-left: 10px;
+            padding-top: 20px;
+            padding-right: 50px;
+            align-items: center;
+}
+
+.event {
+    height: 120px;
+    width: 60px:
+}
+
+ul {
+    list-style-type: none;
+    margin-top: 20px;
 }
