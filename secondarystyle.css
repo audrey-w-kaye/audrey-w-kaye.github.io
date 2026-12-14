@@ -99,3 +99,10 @@ li {
 margin-bottom: 10px;
 background-color:#ebcfeb;
 }
+
+/* Proper spacing for bio section */
+.bio-layout {
+            flex-wrap: nowrap;
+            align-items: flex-start;
+}
+
