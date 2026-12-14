@@ -1,3 +1,5 @@
+/* Made a seperate CSS page for the Index (style.css) vs. rest of the website to not confuse the two */
+/* General Text and Backgrounds */
 body {
     background-color: #ECB6EC;
 }
@@ -17,29 +19,25 @@ h2 {
     padding-top: 15px;
 }
 
-h5 {
-    font-family: Helvetica;
-    color:#5C005C;
-}
-
 p {
     font-family: Helvetica;
     color: #5C005C;
     padding-left: 10px;
 }
 
-a {
-    font-family: Helvetica;
-    color: #5C005C;
+/* Bootstrap cards (Music Releases section) */
+.card-body {
+    background-color: #ebcfeb;
 }
 
+h5 {
+    font-family: Helvetica;
+    color:#5C005C;
+}
+
+/* Links and Buttons */
 a:hover {
     color: #380038;
-}
-
-iframe {
-    padding-bottom: 10px;
-    padding-left: 10px;
 }
 
 .btn-primary {
@@ -67,10 +65,17 @@ iframe {
     border-color: #380038;
 }
 
+a {
+    font-family: Helvetica;
+    color: #5C005C;
+}
+
+/* Contact form padding */
 .contact-form {
     padding-bottom: 20px;
 }
 
+/* Event containers */
 .flex-container {
             display: flex;
             flex-wrap: wrap;
@@ -87,14 +92,10 @@ iframe {
 ul {
     list-style-type: none;
     margin-top: 20px;
-    padding-right: 20px;
+    padding-right: 30px;
 }
 
 li {
 margin-bottom: 10px;
 background-color:#ebcfeb;
-}
-
-.card-body {
-    background-color: #ebcfeb;
 }

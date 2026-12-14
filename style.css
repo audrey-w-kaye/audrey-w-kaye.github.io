@@ -7,6 +7,7 @@ body {
     justify-content: center;
 }
 
+/* Main Pretty Privilege photo in centre */
 .main-image img {
     display: block;
     width: 210px;
@@ -32,11 +33,12 @@ h3 {
     white-space: nowrap;
 }
 
+/* For labels on the photo links */
 .hero {
     text-align: center;
 }
 
-/* This section is to place the links around the main image in semicircles (had some AI help because the placement was confusing to get consistent */
+/* This section is to place the links around the main image in semicircles (had some AI help because the placement was confusing to get consistent. May be a little less efficient than it should be but it took a while to get it to work. */
 .hero-stage {
     position: relative;
     width: min(760px, 94vw);
