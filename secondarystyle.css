@@ -25,6 +25,14 @@ p {
     padding-left: 10px;
 }
 
+.biotext {
+    padding-right: 50px;
+}
+
+iframe {
+    padding: 15px;
+}
+
 /* Bootstrap cards (Music Releases section) */
 .card-body {
     background-color: #ebcfeb;
