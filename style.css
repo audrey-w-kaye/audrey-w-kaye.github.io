@@ -86,6 +86,7 @@ h3 {
     transition: transform 150ms ease;
 }
 
+/* Wiggle animation for homepage links */
 .image-link:hover img {
     animation: image-hover 180ms ease-in-out infinite alternate;
 }

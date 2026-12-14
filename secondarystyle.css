@@ -29,11 +29,13 @@ p {
     padding-right: 50px;
 }
 
+/* Padding for social media logos on bio page */
 .social-logo {
     margin-left: 15px;
     margin-top: 10px;
 }
 
+/* For Soundcloud player embed */
 iframe {
     padding: 15px;
 }
