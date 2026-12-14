@@ -29,6 +29,11 @@ p {
     padding-right: 50px;
 }
 
+.social-logo {
+    margin-left: 15px;
+    margin-top: 10px;
+}
+
 iframe {
     padding: 15px;
 }
